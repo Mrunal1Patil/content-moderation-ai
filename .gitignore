@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+app.db
+
+# Node
+web/node_modules/
+web/dist/
+web/.vite/
+
+# OS
+.DS_Store
+
